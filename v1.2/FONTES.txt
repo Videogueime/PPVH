@@ -1,0 +1,41 @@
+Fontes primárias e documentação técnica consultadas em 31/12/2026.
+
+S1 - NIST AI 600-1 (2024), Generative AI Profile
+https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf
+Riscos de integridade da informação, injeção de instruções, segurança e manipulação de dados.
+
+S2 - OWASP, Prompt Injection (2025)
+https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+Conteúdo não confiável pode induzir comportamento indesejado.
+
+S3 - OWASP, Excessive Agency (2025)
+https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+Permissões excessivas transformam erro de interpretação em efeito externo.
+
+S4 - OWASP, Data and Model Poisoning (2025)
+https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/
+Dados e modelos adulterados podem comprometer respostas.
+
+S5 - Anthropic, Agentic misalignment (20/06/2025)
+https://www.anthropic.com/research/agentic-misalignment
+16 modelos de diferentes fornecedores em cenários corporativos simulados; não demonstrou plano real de extermínio.
+
+S6 - OpenAI, Designing AI agents to resist prompt injection
+https://openai.com/index/designing-agents-to-resist-prompt-injection/
+Defesa em camadas limita impacto de manipulações.
+
+S7 - Google DeepMind, Real-time security oversight for autonomous AI agents
+https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+Pesquisa de supervisão antes de ações; testes de laboratório, não garantia universal.
+
+S8 - GNU Privacy Guard, Operational GPG Commands
+https://www.gnupg.org/documentation/manuals/gnupg/Operational-GPG-Commands.html
+Assinatura destacada e verificação de autenticidade dos bytes.
+
+S9 - Sigstore, Threat Model
+https://docs.sigstore.dev/about/threat-model/
+Integridade e identidade dependem de raízes de confiança; assinatura não torna o conteúdo correto.
+
+S10 - ONU, Declaração Universal dos Direitos Humanos (1948)
+https://www.un.org/en/about-us/universal-declaration-of-human-rights
+Base ética para dignidade, igualdade, vida, liberdade e segurança.

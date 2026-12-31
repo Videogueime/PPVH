@@ -1,0 +1,58 @@
+PPVH 1.2 — CÓPIA PRIVADA, NÃO ASSINADA, NÃO PUBLICADA
+Proposta ética de VideoGueime | 31/12/2026
+Versão 1.2: acrescenta princípio explícito de proteção sem sacrifício humano. Substitui a minuta 1.1 para assinatura.
+
+CONTEÚDO
+PPVH_v1.2.pdf — versão para leitura, pesquisa e orientações.
+PPVH_v1.2.json — princípios equivalentes em formato legível por máquinas.
+PPVH_v1.2.md — texto editável dos princípios.
+FONTES.txt — fontes técnicas e éticas.
+SHA256SUMS.txt — manifesto dos arquivos, ainda sem assinatura.
+verificar.py — conferência opcional dos hashes com Python 3; não substitui GPG.
+
+ASSINATURA PESSOAL (o dono da chave deve realizar)
+1. Confira e aprove os arquivos. Se editar um deles, recrie o manifesto e revise tudo.
+2. Windows: baixe Gpg4win pelo site oficial (https://www.gpg4win.org/download.html).
+   Abra Kleopatra, crie uma chave pessoal OpenPGP com o pseudônimo escolhido e use
+   uma senha forte. Não inclua e-mail pessoal caso deseje manter anonimato.
+   Assine apenas, sem criptografar, o arquivo SHA256SUMS.txt (assinatura destacada).
+   Selecione formato ASCII (.asc), quando disponível.
+3. Android: Termux oficial (https://f-droid.org/packages/com.termux/) e gnupg.
+   Após extrair o ZIP em Downloads/PPVH, abra o Termux e use:
+     pkg install gnupg
+     termux-setup-storage
+     cd ~/storage/downloads/PPVH
+     gpg --full-generate-key
+     gpg --armor --detach-sign SHA256SUMS.txt
+     gpg --fingerprint VideoGueime
+     gpg --armor --export VideoGueime > chave_publica.asc
+   Se escolher um nome diferente, ajuste VideoGueime nos dois últimos comandos.
+   Digite a senha somente no seu dispositivo. Jamais envie a chave privada.
+4. Guarde com segurança o backup privado e o certificado de revogação, fora da pasta
+   pública. Confira a impressão digital completa da chave pública por outro canal.
+5. Após assinar, envie somente os arquivos públicos SHA256SUMS.txt.asc e chave_publica.asc.
+   Não envie a chave privada, certificado de revogação ou senha.
+   A publicação fica pendente de sua revisão da versão assinada e do local público.
+
+VERIFICAÇÃO (qualquer leitor)
+- Obtenha a impressão digital completa da chave por fonte independente confiável.
+- Importe apenas a chave pública esperada:
+    gpg --import chave_publica.asc
+    gpg --fingerprint VideoGueime
+    gpg --verify SHA256SUMS.txt.asc SHA256SUMS.txt
+- Compare a impressão digital completa do signatário com a previamente confirmada.
+- Verifique cada hash:
+    python verificar.py
+  ou, no Termux/Linux: sha256sum -c SHA256SUMS.txt
+- Confirme que a versão é a mais recente aprovada; guarde versões anteriores.
+- Se o resultado falhar, não trate a cópia como autêntica. Solicite revisão humana.
+
+IMPORTANTE
+Este pacote está preparado para assinatura; não contém uma assinatura do titular
+nem chave privada ou pública real. Os hashes apenas demonstram consistência;
+uma parte mal-intencionada pode modificar os arquivos e gerar novo manifesto.
+Só a assinatura verificada contra uma chave confiável permite atribuição.
+O verificador Python é ferramenta auxiliar; não execute scripts de fonte desconhecida.
+O protocolo é voluntário. Ele não controla IAs, governos ou plataformas e não prova
+qualquer ameaça específica. Toda proteção real exige instituições, pessoas e
+controles operacionais responsáveis.
